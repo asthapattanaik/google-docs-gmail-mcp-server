@@ -64,11 +64,7 @@ def create_email_draft(to: str, subject: str, body: str):
         # -------- FORMAT BODY -------- #
         timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
-        formatted_body = f"""
-[{timestamp}]
-
-{body}
-"""
+        formatted_body = body
 
         # -------- AUTH -------- #
         creds = get_creds()
