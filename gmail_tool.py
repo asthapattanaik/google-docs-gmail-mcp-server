@@ -22,7 +22,7 @@ def create_message(to: str, subject: str, body: str):
     """
 
     try:
-        message = MIMEText(body)
+        message = MIMEText(body,html)
         message["to"] = to
         message["subject"] = subject
 
